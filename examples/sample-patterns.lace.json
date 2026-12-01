@@ -1,0 +1,203 @@
+{
+  "format": "lace-pattern-file",
+  "version": 1,
+  "exportedAt": "2026-12-01T04:37:36.215Z",
+  "app": "lace-workbench",
+  "patterns": [
+    {
+      "id": "pat_example_six",
+      "name": "6 针校验花边",
+      "revision": 1,
+      "castOn": 6,
+      "rows": [
+        {
+          "id": "row_ex_six_0",
+          "nodes": [
+            {
+              "type": "stitch",
+              "id": "st_ex_1",
+              "kind": "K"
+            },
+            {
+              "type": "repeat",
+              "id": "rp_ex_4",
+              "count": 2,
+              "label": "花眼",
+              "children": [
+                {
+                  "type": "stitch",
+                  "id": "st_ex_2",
+                  "kind": "YO"
+                },
+                {
+                  "type": "stitch",
+                  "id": "st_ex_3",
+                  "kind": "D"
+                }
+              ]
+            },
+            {
+              "type": "stitch",
+              "id": "st_ex_5",
+              "kind": "K"
+            }
+          ],
+          "note": "第 1 行：K，[YO,D]×2，K —— 消耗 6、产出 6"
+        },
+        {
+          "id": "row_ex_six_1",
+          "nodes": [
+            {
+              "type": "stitch",
+              "id": "st_ex_6",
+              "kind": "P"
+            },
+            {
+              "type": "stitch",
+              "id": "st_ex_7",
+              "kind": "K"
+            },
+            {
+              "type": "stitch",
+              "id": "st_ex_8",
+              "kind": "YO"
+            },
+            {
+              "type": "stitch",
+              "id": "st_ex_9",
+              "kind": "K"
+            },
+            {
+              "type": "stitch",
+              "id": "st_ex_10",
+              "kind": "D"
+            },
+            {
+              "type": "stitch",
+              "id": "st_ex_11",
+              "kind": "K"
+            }
+          ],
+          "note": "第 2 行：P,K,YO,K,D,K —— 消耗 6、产出 6"
+        }
+      ],
+      "createdAt": "2026-12-01T04:37:36.215Z",
+      "updatedAt": "2026-12-01T04:37:36.215Z"
+    },
+    {
+      "id": "pat_example_nested",
+      "name": "嵌套花边（定位演示）",
+      "revision": 1,
+      "castOn": 18,
+      "rows": [
+        {
+          "id": "row_ex_nested_0",
+          "nodes": [
+            {
+              "type": "stitch",
+              "id": "st_ex_24",
+              "kind": "K"
+            },
+            {
+              "type": "repeat",
+              "id": "rp_ex_17",
+              "count": 2,
+              "label": "外层花边 A",
+              "children": [
+                {
+                  "type": "stitch",
+                  "id": "st_ex_12",
+                  "kind": "K"
+                },
+                {
+                  "type": "repeat",
+                  "id": "rp_ex_15",
+                  "count": 3,
+                  "label": "内层花眼",
+                  "children": [
+                    {
+                      "type": "stitch",
+                      "id": "st_ex_13",
+                      "kind": "YO"
+                    },
+                    {
+                      "type": "stitch",
+                      "id": "st_ex_14",
+                      "kind": "D"
+                    }
+                  ]
+                },
+                {
+                  "type": "stitch",
+                  "id": "st_ex_16",
+                  "kind": "P"
+                }
+              ]
+            },
+            {
+              "type": "stitch",
+              "id": "st_ex_25",
+              "kind": "K"
+            }
+          ],
+          "note": "第 1 行：K，外层 A×2（每段含内层花眼×3），K —— 消耗 18、产出 18"
+        },
+        {
+          "id": "row_ex_nested_1",
+          "nodes": [
+            {
+              "type": "stitch",
+              "id": "st_ex_26",
+              "kind": "P"
+            },
+            {
+              "type": "repeat",
+              "id": "rp_ex_23",
+              "count": 2,
+              "label": "外层花边 B",
+              "children": [
+                {
+                  "type": "stitch",
+                  "id": "st_ex_18",
+                  "kind": "P"
+                },
+                {
+                  "type": "repeat",
+                  "id": "rp_ex_21",
+                  "count": 3,
+                  "label": "内层回花",
+                  "children": [
+                    {
+                      "type": "stitch",
+                      "id": "st_ex_19",
+                      "kind": "D"
+                    },
+                    {
+                      "type": "stitch",
+                      "id": "st_ex_20",
+                      "kind": "YO"
+                    }
+                  ]
+                },
+                {
+                  "type": "stitch",
+                  "id": "st_ex_22",
+                  "kind": "K"
+                }
+              ]
+            },
+            {
+              "type": "stitch",
+              "id": "st_ex_27",
+              "kind": "P"
+            }
+          ],
+          "note": "第 2 行：P，外层 B×2（每段含内层回花×3），P —— 消耗 18、产出 18"
+        }
+      ],
+      "createdAt": "2026-12-01T04:37:36.215Z",
+      "updatedAt": "2026-12-01T04:37:36.215Z"
+    }
+  ],
+  "sessions": []
+}

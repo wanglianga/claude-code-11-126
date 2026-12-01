@@ -1,0 +1,10 @@
+services:
+  lace-workbench:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: lace-workbench:1.0.0
+    container_name: lace-workbench
+    ports:
+      - "8080:80"
+    restart: unless-stopped
